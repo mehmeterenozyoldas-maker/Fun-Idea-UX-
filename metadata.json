@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Acoustic Sink",
+  "description": "A cinematic 3D music player that mimics the acoustic amplification and reverb of placing a physical phone inside a ceramic sink.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
